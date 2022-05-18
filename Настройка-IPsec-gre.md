@@ -3,28 +3,49 @@
 
 
 interface Tunne 1
+
 ip address адрес маска
+
 tunnel mode gre ip
+
 tunnel source адрес источника
+
 tunnel destination адрес назначения
+
 router eigrp 6500
+
 и расписываем сети
 
+
+
 crypto isakmp policy 1
+
 encr aes
+
 authentication pre-share
+
 hash sha256
+
 group 14
 
+
 crypto isakmp key TheSecretMustBeAtLeast13bytes address адрес назначения
+
 crypto isakmp nat keepalive 5
 
+
 crypto ipsec transform-set название esp-aes 256 esp-sha256-hmac
+
 mode tunnel
 
+
 crypto ipsec profile название
+
 set transform-set название
 
+
 interface Tunnel1
+
 tunnel mode ipsec ipv4
+
 tunnel protection ipsec profile название
