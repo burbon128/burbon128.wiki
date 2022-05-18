@@ -38,7 +38,7 @@ hash sha256
 group 14
 
 
-crypto isakmp key TheSecretMustBeAtLeast13bytes address адрес назначения
+crypto isakmp key ключ,которыйодинаковыйдля2хустройств address адрес назначения
 
 crypto isakmp nat keepalive 5
 
