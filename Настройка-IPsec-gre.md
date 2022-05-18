@@ -49,3 +49,8 @@ interface Tunnel1
 tunnel mode ipsec ipv4
 
 tunnel protection ipsec profile название
+
+проверка шифрования
+
+show crypto isakmp sa
+show crypto ipsec sa
