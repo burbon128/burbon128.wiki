@@ -89,6 +89,9 @@ ip nat inside source static udp 192.168.100.200 53 4.4.4.100 53
 ![image](https://user-images.githubusercontent.com/105817116/169159803-6eed7d34-ab5e-4e3d-abe8-f4ef6df00ac5.png)
 
 
+проверку делаем нслукапом или host "доменный адрес"
+
+
 
 
 
