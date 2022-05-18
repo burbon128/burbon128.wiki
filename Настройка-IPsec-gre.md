@@ -53,4 +53,5 @@ tunnel protection ipsec profile название
 проверка шифрования
 
 show crypto isakmp sa
+
 show crypto ipsec sa
