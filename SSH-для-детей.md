@@ -39,7 +39,7 @@ systemctl start sshd
 
 systemctl enable ssh
 
-WEB-R
+WR
 
 apt-cdrom add
 
