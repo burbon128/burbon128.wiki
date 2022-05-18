@@ -63,12 +63,19 @@ CLI
 ![image](https://user-images.githubusercontent.com/105817116/169159022-5f1885bb-05d1-40b7-9218-0aa4eddf3e06.png)
 
 Cisco router
+
 ip domain name int.demo.wsr
+
 ip name-server 192.168.100.200
+
 ntp server ntp.int.demo.wsr
+
 Cisco router
+
 ip domain name int.demo.wsr
+
 ip name-server 192.168.100.200
+
 ntp server ntp.int.demo.wsr
 
 
