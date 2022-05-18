@@ -39,10 +39,15 @@ systemctl restart apparmor.service
 Таким образом выглядит типовая запись зоны по умолчанию:
 
 nano /etc/bind/named.conf.default-zones
+
 zone "bukakke.wsr" {
+
    type master;
+
    allow-transfer { any; };
+
    file "/opt/dns/nucklear";
+
 };
 
 
